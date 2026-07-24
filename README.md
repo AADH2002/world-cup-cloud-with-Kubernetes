@@ -349,8 +349,4 @@ After successful execution, the project produces
 
 # Author
 
-Cloud Computing Course Project
-
-Phase 2
-
-Kubernetes • GitLab CI/CD • Hadoop Streaming
+AADH2002
