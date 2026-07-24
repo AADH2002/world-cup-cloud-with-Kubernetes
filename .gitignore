@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual Environments
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+output/
+
+# Kubernetes / Minikube
+.minikube/
+
+# Terraform (if used later)
+.terraform/
+
+# Build artifacts
+dist/
+build/
+
+# Hadoop outputs
+part-*
+_SUCCESS
